@@ -1,0 +1,175 @@
+/* ======== Page Layout ======== */
+.page {
+  padding: 40px;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.page h2 {
+  color: #c5cae9;
+  margin-bottom: 50px;
+}
+
+.page p {
+  color: #ddd;
+  font-size: 18px;
+}
+
+/* ======== Navbar Fix ======== */
+.navbar {
+  background-color: #3949ab;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* ======== Footer Fix ======== */
+footer {
+  background-color: #3949ab;
+  text-align: center;
+  color: white;
+  padding: 12px 0;
+  margin-top: 50px;
+  font-weight: 500;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+/* ======== Search Bar ======== */
+.search-bar {
+  width: 400px;
+  padding: 10px;
+  margin: 20px auto;
+  display: block;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  text-align: center;
+}
+/* ======= Buttons ======= */
+.btn {
+  background-color: #3f51b5;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #5c6bc0;
+}
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 16px 0;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  background-color: #222;
+  color: rgb(250, 246, 246);
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+/* Make sure the whole screen is used */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #111; /* dark background full width */
+}
+
+/* The outer container */
+.page {
+  width: 100vw; /* full viewport width */
+  min-height: 100vh; /* full height */
+  margin: 0;
+  padding: 40px 0;
+  background-color: #111;
+  color: rgb(246, 244, 244);
+  text-align: center;
+}
+/* ======== Cultural Page Image Fix ======== */
+.highlight img {
+  width: 100%;
+  height: auto;           /* ensures the full image shows */
+  max-height: 500px;      /* prevents extremely tall images */
+  object-fit: contain;    /* shows entire image (no cropping) */
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;     /* optional, for smooth corners */
+}
+/* ======== Layout Fix for Main Content ======== */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full screen height */
+}
+
+.main-content {
+  flex: 1; /* pushes footer to bottom */
+  width: 100%;
+  overflow-x: hidden; /* prevents side scrollbars */
+}
+
+/* ======== Fix for images showing half ======== */
+.card img,
+.highlight img {
+  width: 100%;
+  height: auto;
+  object-fit: contain; /* show full image without cropping */
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+  max-height: 500px; /* optional limit to keep them neat */
+}
+
+/* ======== Card Styling Fix (Make Background Black) ======== */
+.card-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+  background-color: #111; /* black background behind images */
+  padding: 20px 0;
+}
+
+.card {
+  background-color: #111; /* remove white background */
+  color: #fff;
+  width: 80%;
+  max-width: 900px;
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+
+
+
+
+body {
+  background-color: white !important;
+  color: black !important;
+}
